@@ -1,0 +1,28 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "WhisperWallet",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/src/whisperwallet/main.py",
+            "console": "integratedTerminal",
+            "pythonPath": "${workspaceFolder}/.venv/bin/python",
+            "cwd": "${workspaceFolder}",
+            "env": {
+                "PYTHONPATH": "${workspaceFolder}/src"
+            },
+            "justMyCode": true
+        },
+        {
+            "name": "WhisperWallet (Module)",
+            "type": "python",
+            "request": "launch",
+            "module": "whisperwallet",
+            "console": "integratedTerminal",
+            "pythonPath": "${workspaceFolder}/.venv/bin/python",
+            "cwd": "${workspaceFolder}/src",
+            "justMyCode": true
+        }
+    ]
+}
